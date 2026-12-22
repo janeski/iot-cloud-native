@@ -24,6 +24,8 @@
     <PackageReference Include="Aspire.Npgsql" Version="9.0.0" />
   <PackageReference Include="KubernetesClient" Version="21.0.8" />
   <PackageReference Include="OpenTelemetry.Api" Version="1.17.0" />
+  <PackageReference Include="System.Text.Json" Version="10.0.16" />
+  <PackageReference Include="YamlDotNet" Version="18.1.2" />
   </ItemGroup>
 
   <ItemGroup>
